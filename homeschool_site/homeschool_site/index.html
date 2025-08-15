@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horario Homeschool Interactivo</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f8fafc; color: #334155; margin: 0; padding: 0; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 1.5rem; }
+        header { background-color: #4f46e5; color: #ffffff; padding: 2rem 1.5rem; border-radius: 0.75rem; margin-bottom: 2rem; text-align: center; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); }
+        h1 { margin-top: 0; margin-bottom: 0.5rem; }
+        .schedule-table { width: 100%; border-collapse: separate; border-spacing: 0; margin-bottom: 3rem; }
+        .schedule-table th, .schedule-table td { padding: 0.75rem 1rem; text-align: left; border-bottom: 1px solid #e2e8f0; }
+        .schedule-table th { background-color: #e0e7ff; font-weight: 600; color: #3730a3; text-transform: uppercase; font-size: 0.875rem; letter-spacing: 0.05em; }
+        .schedule-table tbody tr:nth-child(even) { background-color: #f1f5f9; }
+        .schedule-table tbody tr:hover { background-color: #e2e8f0; }
+        .note-box { background-color: #eff6ff; border-left: 4px solid #3b82f6; padding: 1rem 1.5rem; border-radius: 0.5rem; margin-bottom: 2rem; }
+        .note-box p { margin: 0; line-height: 1.6; }
+        .note-box strong { color: #1d4ed8; }
+        .action-btn { background-color: #4f46e5; color: white; border: none; padding: 0.4rem 0.8rem; border-radius: 0.375rem; cursor: pointer; text-decoration: none; display: inline-block; }
+        .action-btn:hover { background-color: #4338ca; }
+        .secondary-btn { background-color: #64748b; }
+        .secondary-btn:hover { background-color: #475569; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Horario de Homeschool Interactivo</h1>
+            <p>Planificación para Maritrini (8°) y Emi (7°)</p>
+            <p>Del 15 de Agosto al 15 de Octubre de 2025</p>
+        </header>
+
+        <div class="note-box">
+            <p><strong>¿Cómo usar esta página?</strong> Haz clic en <em>Ver Clase</em> para abrir el contenido interactivo de la lección.  Allí encontrarás textos explicativos, actividades y ejercicios para reforzar los conceptos.</p>
+        </div>
+
+        <h2 style="color:#4f46e5;margin-top:2rem;margin-bottom:1rem;">Detalle Semanal</h2>
+        <table class="schedule-table">
+            <thead>
+                <tr>
+                    <th>Semana</th>
+                    <th>Fecha</th>
+                    <th>Asignatura</th>
+                    <th>Tema/Unidad</th>
+                    <th>Hija(s)</th>
+                    <th>Clase</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>15 Ago</td>
+                    <td>Ciencias N.</td>
+                    <td>Materia, Átomos y Gases</td>
+                    <td>Ambas</td>
+                    <td><a class="action-btn" href="classes/class_s1_1.html">Ver Clase</a></td>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>16 Ago</td>
+                    <td>Ciencias N.</td>
+                    <td>Células y Microorganismos</td>
+                    <td>Ambas</td>
+                    <td><a class="action-btn" href="classes/class_s1_2.html">Ver Clase</a></td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>22 Ago</td>
+                    <td>Ciencias N.</td>
+                    <td>Sistemas del Cuerpo Humano</td>
+                    <td>Ambas</td>
+                    <td><a class="action-btn" href="classes/class_s2_1.html">Ver Clase</a></td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>23 Ago</td>
+                    <td>Ciencias N.</td>
+                    <td>Sexualidad y Salud Integral</td>
+                    <td>Ambas</td>
+                    <td><a class="action-btn" href="classes/class_s2_2.html">Ver Clase</a></td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>29 Ago</td>
+                    <td>Inglés</td>
+                    <td>Lectura: Ideas Generales</td>
+                    <td>Ambas</td>
+                    <td><a class="action-btn" href="classes/class_s3_1.html">Ver Clase</a></td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>30 Ago</td>
+                    <td>Inglés</td>
+                    <td>Lectura: Conectores y Vocab.</td>
+                    <td>Ambas</td>
+                    <td><a class="action-btn" href="classes/class_s3_2.html">Ver Clase</a></td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>05 Sep</td>
+                    <td>Inglés</td>
+                    <td>Producción Escrita: Historias</td>
+                    <td>Ambas</td>
+                    <td><a class="action-btn" href="classes/class_s4_1.html">Ver Clase</a></td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>06 Sep</td>
+                    <td>Inglés</td>
+                    <td>Producción Escrita: Funciones</td>
+                    <td>Ambas</td>
+                    <td><a class="action-btn" href="classes/class_s4_2.html">Ver Clase</a></td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>12 Sep</td>
+                    <td>Ciencias N.</td>
+                    <td>Física: Fuerzas</td>
+                    <td>Emi (7°)</td>
+                    <td><a class="action-btn" href="classes/class_s5_1.html">Ver Clase</a></td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>13 Sep</td>
+                    <td>Ciencias N.</td>
+                    <td>Física: Tectónica de Placas</td>
+                    <td>Emi (7°)</td>
+                    <td><a class="action-btn" href="classes/class_s5_2.html">Ver Clase</a></td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>19 Sep</td>
+                    <td>Ciencias N.</td>
+                    <td>Física: Circuitos Eléctricos</td>
+                    <td>Maritrini (8°)</td>
+                    <td><a class="action-btn" href="classes/class_s6_1.html">Ver Clase</a></td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>20 Sep</td>
+                    <td>Ciencias N.</td>
+                    <td>Física: Calor y Energía</td>
+                    <td>Maritrini (8°)</td>
+                    <td><a class="action-btn" href="classes/class_s6_2.html">Ver Clase</a></td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>26 Sep</td>
+                    <td>Ciencias N.</td>
+                    <td>Biología: Plan de Salud</td>
+                    <td>Maritrini (8°)</td>
+                    <td><a class="action-btn" href="classes/class_s7_1.html">Ver Clase</a></td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>27 Sep</td>
+                    <td>Ciencias N.</td>
+                    <td>Biología: Nuevo Individuo</td>
+                    <td>Maritrini (8°)</td>
+                    <td><a class="action-btn" href="classes/class_s7_2.html">Ver Clase</a></td>
+                </tr>
+            </tbody>
+        </table>
+        <footer style="text-align:center;padding:1rem 0;color:#64748b;">
+            <p>&copy; 2025 Planificación Homeschool.  Creado para apoyar el estudio en casa.</p>
+        </footer>
+    </div>
+</body>
+</html>

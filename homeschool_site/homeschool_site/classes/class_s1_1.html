@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materia, Modelos Atómicos y Gases</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f8fafc; color: #334155; margin:0; padding:0; }
+        .container { max-width: 1000px; margin: 0 auto; padding: 1.5rem; }
+        header { margin-bottom: 1rem; }
+        header h1 { color: #4f46e5; margin: 0; }
+        a.back-link { color: #4f46e5; text-decoration: none; font-size: 0.9rem; }
+        a.back-link:hover { text-decoration: underline; }
+        h2 { color: #3730a3; margin-top: 1.5rem; }
+        details { margin-bottom: 1rem; }
+        details summary { cursor: pointer; font-weight: bold; }
+        button { background-color: #4f46e5; color: white; border: none; padding: 0.4rem 0.8rem; border-radius: 0.375rem; cursor: pointer; margin-top: 0.5rem; }
+        button:hover { background-color: #4338ca; }
+        select, input[type='text'], textarea { width: auto; padding: 0.3rem; border: 1px solid #cbd5e1; border-radius: 0.375rem; }
+        table th, table td { border: 1px solid #e2e8f0; padding: 0.4rem; text-align: left; }
+        table th { background-color: #e0e7ff; }
+        table { border-collapse: collapse; width:100%; margin-bottom:1rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="../index.html" class="back-link">&larr; Volver al horario</a>
+            <h1>Materia, Modelos Atómicos y Gases</h1>
+        </header>
+        <img src="../assets/class_s1_1.png" alt="Materia, Modelos Atómicos y Gases" style="max-width:100%;border-radius:0.5rem;margin-bottom:1rem;">
+        
+<h2>Explorando la estructura de la materia</h2>
+<p>En esta lección aprenderás cómo ha evolucionado nuestra comprensión del átomo y las leyes que describen el comportamiento de los gases. Usa los botones para descubrir cada modelo atómico y luego responde el cuestionario.</p>
+
+<div id="atomic-timeline">
+    <button onclick="showModel('democritus')">Demócrito</button>
+    <button onclick="showModel('dalton')">Dalton</button>
+    <button onclick="showModel('thomson')">Thomson</button>
+    <button onclick="showModel('rutherford')">Rutherford</button>
+    <button onclick="showModel('bohr')">Bohr</button>
+</div>
+<div id="model-info" style="margin-top:1rem;padding:0.5rem;border:1px solid #e2e8f0;border-radius:0.5rem;background-color:#f8fafc;"></div>
+
+<script>
+const models = {
+    democritus: `<strong>Demócrito (Grecia Antigua):</strong> Propuso que todo está formado por partículas indivisibles llamadas átomos. Esta era una idea filosófica, sin evidencia experimental.`,
+    dalton: `<strong>John Dalton (1808):</strong> Planteó el primer modelo científico: los átomos son esferas sólidas, indivisibles e indestructibles.`,
+    thomson: `<strong>J.J. Thomson (1897):</strong> Descubrió el electrón. Imaginó el átomo como una esfera positiva con electrones incrustados (modelo del "budín de pasas").`,
+    rutherford: `<strong>Ernest Rutherford (1911):</strong> Descubrió el núcleo. Propuso un átomo con un núcleo central positivo y electrones girando alrededor.`,
+    bohr: `<strong>Niels Bohr (1913):</strong> Mejoró el modelo de Rutherford proponiendo que los electrones giran en órbitas definidas con niveles de energía específicos.`
+};
+function showModel(key) {
+    document.getElementById('model-info').innerHTML = models[key];
+}
+</script>
+
+<h3 style="margin-top:2rem;">Leyes de los gases ideales</h3>
+<ul>
+    <li><strong>Ley de Boyle:</strong> A temperatura constante, si aumentas la presión, el volumen disminuye (y viceversa).</li>
+    <li><strong>Ley de Charles:</strong> A presión constante, al calentar un gas su volumen aumenta.</li>
+    <li><strong>Ley de Gay-Lussac:</strong> A volumen constante, al calentar un gas su presión aumenta.</li>
+</ul>
+
+<h3>Cuestionario</h3>
+<form id="quiz_s1_1">
+    <p>1. ¿Quién propuso por primera vez que la materia está formada por átomos indivisibles?</p>
+    <label><input type="radio" name="q1" value="Democritus"> Demócrito</label><br>
+    <label><input type="radio" name="q1" value="Dalton"> Dalton</label><br>
+    <label><input type="radio" name="q1" value="Thomson"> Thomson</label>
+
+    <p>2. ¿Qué ley explica que al aumentar la temperatura de un gas a presión constante, su volumen aumenta?</p>
+    <label><input type="radio" name="q2" value="Boyle"> Boyle</label><br>
+    <label><input type="radio" name="q2" value="Charles"> Charles</label><br>
+    <label><input type="radio" name="q2" value="Gay"> Gay-Lussac</label>
+
+    <p>3. Una lata de aerosol que explota al estar al sol es un ejemplo de la ley de...</p>
+    <label><input type="radio" name="q3" value="Boyle2"> Boyle</label><br>
+    <label><input type="radio" name="q3" value="Charles2"> Charles</label><br>
+    <label><input type="radio" name="q3" value="Gay2"> Gay-Lussac</label>
+
+    <br><br>
+    <button type="button" onclick="checkQuizS1()">Ver resultados</button>
+</form>
+<div id="quiz-result-s1" style="margin-top:1rem;font-weight:bold;"></div>
+
+<script>
+function checkQuizS1() {
+    let score = 0;
+    const form = document.getElementById('quiz_s1_1');
+    const a1 = form.q1.value;
+    const a2 = form.q2.value;
+    const a3 = form.q3.value;
+    if (a1 === 'Democritus') score++;
+    if (a2 === 'Charles') score++;
+    if (a3 === 'Gay2') score++;
+    document.getElementById('quiz-result-s1').innerText = `Has obtenido ${score} de 3 respuestas correctas.`;
+}
+</script>
+
+<h3 style="margin-top:2rem;">Clasificación de la materia</h3>
+<p>La materia se clasifica en <strong>sustancias puras</strong> (como elementos y compuestos) y <strong>mezclas</strong> (homogéneas y heterogéneas). Una sustancia pura tiene una composición constante y propiedades definidas, mientras que las mezclas están formadas por dos o más sustancias mezcladas.</p>
+<p><strong>Pregunta:</strong> ¿Es el aire una mezcla o una sustancia pura?</p>
+<select id="matter-question">
+    <option value="">-- Selecciona --</option>
+    <option value="mezcla">Mezcla</option>
+    <option value="pura">Sustancia pura</option>
+</select>
+<button onclick="checkMatter()">Responder</button>
+<div id="matter-result" style="margin-top:0.5rem;font-weight:bold;"></div>
+
+<h3>Métodos de separación de mezclas</h3>
+<p>Diferentes métodos permiten separar los componentes de una mezcla según sus propiedades físicas.</p>
+<form id="separation-form">
+    <p>1. ¿Qué método se utiliza para separar sólidos de líquidos?</p>
+    <select name="m1">
+        <option value="">-- Selecciona --</option>
+        <option value="filtracion">Filtración</option>
+        <option value="destilacion">Destilación</option>
+        <option value="decantacion">Decantación</option>
+    </select>
+    <p>2. ¿Qué método se usa para separar líquidos que no se mezclan, como aceite y agua?</p>
+    <select name="m2">
+        <option value="">-- Selecciona --</option>
+        <option value="filtracion">Filtración</option>
+        <option value="destilacion">Destilación</option>
+        <option value="decantacion">Decantación</option>
+    </select>
+    <p>3. ¿Qué método se emplea para separar líquidos con diferentes puntos de ebullición?</p>
+    <select name="m3">
+        <option value="">-- Selecciona --</option>
+        <option value="filtracion">Filtración</option>
+        <option value="destilacion">Destilación</option>
+        <option value="decantacion">Decantación</option>
+    </select><br><br>
+    <button type="button" onclick="checkSeparation()">Ver resultados</button>
+</form>
+<div id="sep-result" style="margin-top:0.5rem;font-weight:bold;"></div>
+
+<h3>La tabla periódica</h3>
+<p>La tabla periódica organiza los elementos químicos de acuerdo con su número atómico. Cada columna se llama <strong>grupo</strong> y cada fila se llama <strong>período</strong>. Los elementos que pertenecen al mismo grupo comparten propiedades químicas similares.</p>
+<p>Observa esta representación simplificada:</p>
+<img src="../assets/periodic_table.png" alt="Tabla periódica simplificada" style="max-width:100%;border:1px solid #e2e8f0;border-radius:0.5rem;margin-bottom:0.5rem;">
+<p>Responde las siguientes preguntas:</p>
+<form id="table-form">
+    <p>1. ¿El sodio es un metal o un no metal?</p>
+    <input type="text" name="t1"><br>
+    <p>2. ¿Cómo se llama el grupo 18 de la tabla periódica?</p>
+    <input type="text" name="t2"><br>
+    <p>3. Los elementos de un período tienen la misma cantidad de ...</p>
+    <input type="text" name="t3"><br><br>
+    <button type="button" onclick="checkTable()">Ver resultados</button>
+</form>
+<div id="table-result" style="margin-top:0.5rem;font-weight:bold;"></div>
+
+<script>
+function checkMatter() {
+    const val = document.getElementById('matter-question').value;
+    const result = document.getElementById('matter-result');
+    if (val === 'mezcla') {
+        result.innerText = 'Correcto: el aire es una mezcla de gases.';
+    } else if (val === 'pura') {
+        result.innerText = 'Incorrecto. El aire es una mezcla de gases.';
+    } else {
+        result.innerText = 'Selecciona una respuesta.';
+    }
+}
+function checkSeparation() {
+    const f = document.getElementById('separation-form');
+    let score = 0;
+    if (f.m1.value === 'filtracion') score++;
+    if (f.m2.value === 'decantacion') score++;
+    if (f.m3.value === 'destilacion') score++;
+    document.getElementById('sep-result').innerText = `Respuestas correctas: ${score} de 3.`;
+}
+function checkTable() {
+    const f = document.getElementById('table-form');
+    let score = 0;
+    const a1 = f.t1.value.trim().toLowerCase();
+    if (a1.includes('metal')) score++;
+    const a2 = f.t2.value.trim().toLowerCase();
+    if (a2.includes('gases') && (a2.includes('nobles') || a2.includes('noble'))) score++;
+    const a3 = f.t3.value.trim().toLowerCase();
+    if (a3.includes('niveles') || a3.includes('capas') || a3.includes('energía')) score++;
+    document.getElementById('table-result').innerText = `Respuestas correctas: ${score} de 3.`;
+}
+</script>
+
+        <h3 style="margin-top:2rem;">Indicadores de evaluación</h3>
+        <ul>
+            <li><strong>CN-7-13:</strong> Describen las magnitudes de presión, volumen y temperatura de gases. Explican la diferencia entre gases y líquidos. Identifican las leyes de los gases ideales (Boyle, Charles, Gay-Lussac).</li><li><strong>CN-7-14:</strong> Diferencian y comparan sustancias puras y mezclas. Identifican procedimientos de separación de mezclas.</li><li><strong>CN-8-12:</strong> Describen la evolución de los modelos atómicos (Dalton, Thomson, Rutherford, Bohr).</li><li><strong>CN-8-14:</strong> Identifican la organización de la tabla periódica y relacionan elementos según sus propiedades.</li>
+        </ul>
+    </div>
+</body>
+</html>

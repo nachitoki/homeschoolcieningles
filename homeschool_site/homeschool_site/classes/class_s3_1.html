@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inglés: Reading - Main Ideas & Details</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f8fafc; color: #334155; margin:0; padding:0; }
+        .container { max-width: 1000px; margin: 0 auto; padding: 1.5rem; }
+        header { margin-bottom: 1rem; }
+        header h1 { color: #4f46e5; margin: 0; }
+        a.back-link { color: #4f46e5; text-decoration: none; font-size: 0.9rem; }
+        a.back-link:hover { text-decoration: underline; }
+        h2 { color: #3730a3; margin-top: 1.5rem; }
+        details { margin-bottom: 1rem; }
+        details summary { cursor: pointer; font-weight: bold; }
+        button { background-color: #4f46e5; color: white; border: none; padding: 0.4rem 0.8rem; border-radius: 0.375rem; cursor: pointer; margin-top: 0.5rem; }
+        button:hover { background-color: #4338ca; }
+        select, input[type='text'], textarea { width: auto; padding: 0.3rem; border: 1px solid #cbd5e1; border-radius: 0.375rem; }
+        table th, table td { border: 1px solid #e2e8f0; padding: 0.4rem; text-align: left; }
+        table th { background-color: #e0e7ff; }
+        table { border-collapse: collapse; width:100%; margin-bottom:1rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="../index.html" class="back-link">&larr; Volver al horario</a>
+            <h1>Inglés: Reading - Main Ideas & Details</h1>
+        </header>
+        
+        
+<h2>Reading comprehension</h2>
+<p>Aprenderás a identificar la idea principal de un texto y a encontrar información específica. Lee el siguiente texto y responde las preguntas.</p>
+<blockquote style="background-color:#f8fafc;padding:1rem;border-left:4px solid #4f46e5;">
+The Amazon rainforest is the largest tropical rainforest in the world, covering over 5.5 million square kilometers. It's home to an incredible variety of animals, including jaguars, monkeys, and toucans. The Amazon River, which flows through it, is the second longest river in the world. Unfortunately, deforestation is a major threat to this important ecosystem. In 2023, thousands of trees were cut down.
+</blockquote>
+<form id="reading-form">
+    <p>1. What is the main idea of this text?</p>
+    <input type="text" name="q1" style="width:100%;"><br>
+    <p>2. What is the name of the river?</p>
+    <input type="text" name="q2" style="width:100%;"><br>
+    <p>3. What year is mentioned?</p>
+    <input type="text" name="q3" style="width:100%;"><br>
+    <p>4. Name one animal that lives in the Amazon.</p>
+    <input type="text" name="q4" style="width:100%;"><br><br>
+    <button type="button" onclick="checkReading()">Check answers</button>
+</form>
+<div id="reading-result" style="margin-top:1rem;font-weight:bold;"></div>
+<script>
+function checkReading() {
+    const f = document.getElementById('reading-form');
+    let score = 0;
+    const a1 = f.q1.value.toLowerCase();
+    if (a1.includes('amazon') && a1.includes('largest') && (a1.includes('rainforest') || a1.includes('selva'))) score++;
+    const a2 = f.q2.value.trim().toLowerCase();
+    if (a2.includes('amazon')) score++;
+    const a3 = f.q3.value.trim();
+    if (a3.includes('2023')) score++;
+    const a4 = f.q4.value.toLowerCase();
+    if (a4.includes('jaguar') || a4.includes('monkey') || a4.includes('toucan')) score++;
+    document.getElementById('reading-result').innerText = `You answered correctly ${score} out of 4 questions.`;
+}
+</script>
+
+        <h3 style="margin-top:2rem;">Indicadores de evaluación</h3>
+        <ul>
+            <li><strong>IN-7-9 / IN-8-9:</strong> Identifican ideas generales e información explícita en textos simples.</li>
+        </ul>
+    </div>
+</body>
+</html>

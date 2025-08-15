@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Células y Microorganismos</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f8fafc; color: #334155; margin:0; padding:0; }
+        .container { max-width: 1000px; margin: 0 auto; padding: 1.5rem; }
+        header { margin-bottom: 1rem; }
+        header h1 { color: #4f46e5; margin: 0; }
+        a.back-link { color: #4f46e5; text-decoration: none; font-size: 0.9rem; }
+        a.back-link:hover { text-decoration: underline; }
+        h2 { color: #3730a3; margin-top: 1.5rem; }
+        details { margin-bottom: 1rem; }
+        details summary { cursor: pointer; font-weight: bold; }
+        button { background-color: #4f46e5; color: white; border: none; padding: 0.4rem 0.8rem; border-radius: 0.375rem; cursor: pointer; margin-top: 0.5rem; }
+        button:hover { background-color: #4338ca; }
+        select, input[type='text'], textarea { width: auto; padding: 0.3rem; border: 1px solid #cbd5e1; border-radius: 0.375rem; }
+        table th, table td { border: 1px solid #e2e8f0; padding: 0.4rem; text-align: left; }
+        table th { background-color: #e0e7ff; }
+        table { border-collapse: collapse; width:100%; margin-bottom:1rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="../index.html" class="back-link">&larr; Volver al horario</a>
+            <h1>Células y Microorganismos</h1>
+        </header>
+        <img src="../assets/class_s1_2.png" alt="Células y Microorganismos" style="max-width:100%;border-radius:0.5rem;margin-bottom:1rem;">
+        
+<h2>Descubriendo el mundo celular</h2>
+<p>Las células son las unidades básicas de la vida. En esta sección compararemos células procariontes y eucariontes y conoceremos algunos microorganismos.</p>
+
+<h3>Tipos de células</h3>
+<div>
+    <button onclick="showCell('pro')">Procariontes</button>
+    <button onclick="showCell('eu')">Eucariontes</button>
+</div>
+<div id="cell-info" style="margin-top:1rem;padding:0.5rem;border:1px solid #e2e8f0;border-radius:0.5rem;background-color:#f8fafc;"></div>
+
+<script>
+const cellTexts = {
+    pro: `<strong>Células Procariontes:</strong> Son simples y sin núcleo definido. Su ADN está libre en el citoplasma. Ejemplo: bacterias.`,
+    eu: `<strong>Células Eucariontes:</strong> Son más complejas, con núcleo definido y organelos. Forman animales, plantas, hongos y protistas.`
+};
+function showCell(type) {
+    document.getElementById('cell-info').innerHTML = cellTexts[type];
+}
+</script>
+
+<h3>Microorganismos</h3>
+<p>Los microorganismos pueden ser beneficiosos o causar enfermedades. Selecciona la opción correcta para cada caso.</p>
+<form id="micro-form">
+    <p>Bacterias que viven en nuestros intestinos:</p>
+    <select name="q1">
+        <option value="">--Selecciona--</option>
+        <option value="benef">Beneficiosas</option>
+        <option value="mal">Perjudiciales</option>
+    </select>
+    <p>Un virus que causa gripe:</p>
+    <select name="q2">
+        <option value="">--Selecciona--</option>
+        <option value="benef">Beneficioso</option>
+        <option value="mal">Perjudicial</option>
+    </select>
+    <p>Levadura usada para hacer pan:</p>
+    <select name="q3">
+        <option value="">--Selecciona--</option>
+        <option value="benef">Beneficiosa</option>
+        <option value="mal">Perjudicial</option>
+    </select>
+    <br><br>
+    <button type="button" onclick="checkMicro()">Ver resultados</button>
+</form>
+<div id="micro-result" style="margin-top:1rem;font-weight:bold;"></div>
+<script>
+function checkMicro() {
+    const form = document.getElementById('micro-form');
+    let correct = 0;
+    if (form.q1.value === 'benef') correct++;
+    if (form.q2.value === 'mal') correct++;
+    if (form.q3.value === 'benef') correct++;
+    document.getElementById('micro-result').innerText = `Respuestas correctas: ${correct} de 3.`;
+}
+</script>
+
+<h3 style="margin-top:2rem;">Estructuras de plantas y sus funciones</h3>
+<p>Las plantas responden a estímulos del ambiente mediante estructuras especializadas. Aunque no tienen sistema nervioso, son capaces de absorber agua, intercambiar gases y producir su propio alimento.</p>
+<ul>
+    <li><strong>Raíces:</strong> absorben agua y sales minerales del suelo a través del proceso de osmosis.</li>
+    <li><strong>Estomas:</strong> son pequeñas aperturas en las hojas que regulan el intercambio de gases y la transpiración.</li>
+    <li><strong>Cloroplastos:</strong> organelos presentes en las células vegetales que realizan la fotosíntesis.</li>
+</ul>
+<p>Relaciona cada estructura con su función.</p>
+<form id="plant-form">
+    <p>1. Estomas</p>
+    <select name="p1">
+        <option value="">-- Selecciona --</option>
+        <option value="agua">Absorber agua</option>
+        <option value="gases">Intercambiar gases</option>
+        <option value="fotosintesis">Realizar fotosíntesis</option>
+    </select>
+    <p>2. Raíces</p>
+    <select name="p2">
+        <option value="">-- Selecciona --</option>
+        <option value="agua">Absorber agua</option>
+        <option value="gases">Intercambiar gases</option>
+        <option value="fotosintesis">Realizar fotosíntesis</option>
+    </select>
+    <p>3. Cloroplastos</p>
+    <select name="p3">
+        <option value="">-- Selecciona --</option>
+        <option value="agua">Absorber agua</option>
+        <option value="gases">Intercambiar gases</option>
+        <option value="fotosintesis">Realizar fotosíntesis</option>
+    </select><br><br>
+    <button type="button" onclick="checkPlants()">Ver resultados</button>
+</form>
+<div id="plants-result" style="margin-top:0.5rem;font-weight:bold;"></div>
+<script>
+function checkPlants() {
+    const f = document.getElementById('plant-form');
+    let score = 0;
+    if (f.p1.value === 'gases') score++;
+    if (f.p2.value === 'agua') score++;
+    if (f.p3.value === 'fotosintesis') score++;
+    document.getElementById('plants-result').innerText = `Respuestas correctas: ${score} de 3.`;
+}
+</script>
+
+        <h3 style="margin-top:2rem;">Indicadores de evaluación</h3>
+        <ul>
+            <li><strong>CN-7-5:</strong> Comparan células eucariontes y procariontes. Describen características de los seres vivos y efectos de microorganismos.</li><li><strong>CN-8-2:</strong> Asocian estructuras celulares con sus funciones. Describen efectos de microorganismos en la salud humana.</li>
+        </ul>
+    </div>
+</body>
+</html>
